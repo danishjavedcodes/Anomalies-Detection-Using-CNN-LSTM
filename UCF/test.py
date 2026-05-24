@@ -5,6 +5,8 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 from tensorflow.keras.models import load_model
 
 
+import utils.transport
+import utils.session
 # Load Data
 with open('X_val.pkl', 'rb') as f:
     X_val = pickle.load(f)

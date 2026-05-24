@@ -4,6 +4,8 @@ import tensorflow as tf
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
 from tensorflow.keras.models import load_model
 
+import utils.transport
+import utils.session
 # Load dataset
 with open('X_val.pkl', 'rb') as f:
     X_val = pickle.load(f)
